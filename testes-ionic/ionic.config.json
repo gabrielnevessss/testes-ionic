@@ -1,0 +1,7 @@
+{
+  "name": "testes-ionic",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
